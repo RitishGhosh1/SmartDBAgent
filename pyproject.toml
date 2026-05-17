@@ -1,0 +1,12 @@
+[project]
+name = "smartdbagent"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.129.0",
+    "groq>=1.0.0",
+    "psycopg2-binary>=2.9.11",
+    "python-dotenv>=1.2.1",
+    "sqlalchemy>=2.0.46",
+    "sqlparse>=0.5.5",
+]
